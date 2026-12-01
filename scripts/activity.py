@@ -1,23 +1,50 @@
-"""Rewrite the activity block in README.md from public GitHub data."""
+"""Refresh the profile README from public GitHub data."""
 
 import json
 import os
 import re
+import sys
 import urllib.request
 from pathlib import Path
+from urllib.error import URLError
+from urllib.parse import urlencode
 
 USER = "radys-s"
 README = Path(__file__).resolve().parent.parent / "README.md"
-START, END = "<!-- activity:start -->", "<!-- activity:end -->"
+COMMIT_QUERY = f"author:{USER} is:public"
 
 
-def get(path: str) -> list[dict]:
+def get(path: str) -> list[dict] | dict:
     request = urllib.request.Request(f"https://api.github.com{path}")
     request.add_header("Accept", "application/vnd.github+json")
     if token := os.environ.get("GITHUB_TOKEN"):
         request.add_header("Authorization", f"Bearer {token}")
     with urllib.request.urlopen(request, timeout=30) as response:
         return json.load(response)
+
+
+def replace_block(text: str, name: str, content: str) -> str:
+    start, end = f"<!-- {name}:start -->", f"<!-- {name}:end -->"
+    pattern = re.escape(start) + ".*?" + re.escape(end)
+    updated, count = re.subn(pattern, lambda _: f"{start}\n{content}\n{end}", text, flags=re.S)
+    if count != 1:
+        raise SystemExit(f"README must have one {name} block")
+    return updated
+
+
+def refresh_commit_count(text: str) -> str:
+    query = urlencode({"q": COMMIT_QUERY, "per_page": 1})
+    try:
+        result = get(f"/search/commits?{query}")
+    except (URLError, TimeoutError) as error:
+        print(f"Could not refresh the public commit count: {error}", file=sys.stderr)
+        return text
+    if result["incomplete_results"]:
+        return text
+    search = "https://github.com/search?" + urlencode({"q": COMMIT_QUERY, "type": "commits"})
+    count = result["total_count"]
+    label = "public commit" if count == 1 else "public commits"
+    return replace_block(text, "commits", f"### [{count:,} {label}]({search})")
 
 
 def main() -> None:
@@ -45,11 +72,8 @@ def main() -> None:
         lines.append(f"- [{repo['name']}]({repo['html_url']}){description}")
 
     text = README.read_text(encoding="utf-8")
-    block = f"{START}\n" + "\n".join(lines) + f"\n{END}"
-    new = re.sub(re.escape(START) + ".*?" + re.escape(END), lambda _: block, text, flags=re.S)
-    if START not in text:
-        raise SystemExit("README has no activity markers")
-    README.write_text(new, encoding="utf-8")
+    new = replace_block(text, "activity", "\n".join(lines))
+    README.write_text(refresh_commit_count(new), encoding="utf-8")
 
 
 if __name__ == "__main__":
