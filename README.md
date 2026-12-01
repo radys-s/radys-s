@@ -39,12 +39,12 @@ model routing to T3 Code.
 - **recorder** [Aftermind 1.0.1 (build 4)](https://github.com/radys-s/recorder/releases/tag/v1.0.1) · 2026-11-19
 - **aibridge** [v0.2.0](https://github.com/radys-s/aibridge/releases/tag/v0.2.0) · 2026-11-19
 - **growthOS** [v0.2.0](https://github.com/radys-s/growthOS/releases/tag/v0.2.0) · 2026-11-19
-- **gymzapisnik** [1.0.0 beta 14](https://github.com/radys-s/gymzapisnik/releases/tag/v1.0.0-beta.14) (pre-release) · 2026-11-18
 - **aibridge-studio** [v0.6.0](https://github.com/radys-s/aibridge-studio/releases/tag/v0.6.0) · 2026-11-18
+- **refrakt** [v0.2.0](https://github.com/radys-s/refrakt/releases/tag/v0.2.0) · 2026-11-18
 
 ### recently worked on
 
-- [gymzapisnik](https://github.com/radys-s/gymzapisnik) · Offline-first gym log in Czech: fast set entry, PRs, split templates, progression coach. Flutter.
+- [gymzapisnik-beta](https://github.com/radys-s/gymzapisnik-beta) · Tester downloads for Gym zápisník (builds only, all rights reserved)
 - [cassini-hackathon](https://github.com/radys-s/cassini-hackathon) · Second Look: which ship left the oil slick? Ranks ships near Sentinel-1 slick detections with AIS, drift and a chance check. CASSINI Hackathon Prague 2026.
 - [growthOS](https://github.com/radys-s/growthOS) · Ranks competitions, internships and projects by how much they move my profile toward a goal.
 - [aibridge-studio](https://github.com/radys-s/aibridge-studio) · Plan with Claude Code or Codex, implement with a cheap model, verify and review the diff.
