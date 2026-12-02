@@ -1,7 +1,7 @@
 <img src="assets/hero.svg" width="100%" alt="Tomáš Řádek — student from Czechia">
 
 <!-- commits:start -->
-### [700 public commits](https://github.com/search?q=author%3Aradys-s+is%3Apublic&type=commits)
+### [701 public commits](https://github.com/search?q=author%3Aradys-s+is%3Apublic&type=commits)
 <!-- commits:end -->
 
 Hi, I'm Tomáš. I'm in high school in Czechia, and most of what's on this account started as
