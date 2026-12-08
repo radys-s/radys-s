@@ -44,9 +44,9 @@ model routing to T3 Code.
 
 ### recently worked on
 
+- [growthOS](https://github.com/radys-s/growthOS) · Ranks competitions, internships and projects by how much they move my profile toward a goal.
 - [gymzapisnik-beta](https://github.com/radys-s/gymzapisnik-beta) · Tester downloads for Gym zápisník (builds only, all rights reserved)
 - [cassini-hackathon](https://github.com/radys-s/cassini-hackathon) · Second Look: which ship left the oil slick? Ranks ships near Sentinel-1 slick detections with AIS, drift and a chance check. CASSINI Hackathon Prague 2026.
-- [growthOS](https://github.com/radys-s/growthOS) · Ranks competitions, internships and projects by how much they move my profile toward a goal.
 - [aibridge-studio](https://github.com/radys-s/aibridge-studio) · Plan with Claude Code or Codex, implement with a cheap model, verify and review the diff.
 - [stonetown-navrhy](https://github.com/radys-s/stonetown-navrhy) · Ukázkové návrhy webu (demo, ne oficiální stránky)
 <!-- activity:end -->
