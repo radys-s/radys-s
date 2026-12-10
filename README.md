@@ -1,7 +1,7 @@
 <img src="assets/hero.svg" width="100%" alt="Tomáš Řádek — student from Czechia">
 
 <!-- commits:start -->
-### [728 public commits](https://github.com/search?q=author%3Aradys-s+is%3Apublic&type=commits)
+### [731 public commits](https://github.com/search?q=author%3Aradys-s+is%3Apublic&type=commits)
 <!-- commits:end -->
 
 Hi, I'm Tomáš. I'm in high school in Czechia, and most of what's on this account started as
@@ -46,9 +46,9 @@ model routing to T3 Code.
 
 - [posta](https://github.com/radys-s/posta) · Gmail dressed as a desktop mail app in your Omarchy theme. A small Chrome extension.
 - [overview-public](https://github.com/radys-s/overview-public) · A local dashboard of where your computer time, AI tokens and money go, per project
-- [growthOS](https://github.com/radys-s/growthOS) · Ranks competitions, internships and projects by how much they move my profile toward a goal.
-- [gymzapisnik-beta](https://github.com/radys-s/gymzapisnik-beta) · Tester downloads for Gym zápisník (builds only, all rights reserved)
 - [cassini-hackathon](https://github.com/radys-s/cassini-hackathon) · Second Look: which ship left the oil slick? Ranks ships near Sentinel-1 slick detections with AIS, drift and a chance check. CASSINI Hackathon Prague 2026.
+- [refrakt](https://github.com/radys-s/refrakt) · Chat app that routes each prompt across free LLM APIs using your own keys. FastAPI + React.
+- [growthOS](https://github.com/radys-s/growthOS) · Ranks competitions, internships and projects by how much they move my profile toward a goal.
 <!-- activity:end -->
 
 ### what I use
