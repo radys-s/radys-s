@@ -44,11 +44,11 @@ model routing to T3 Code.
 
 ### recently worked on
 
+- [AlgoTrade](https://github.com/radys-s/AlgoTrade) · competition in prague hosted by matfyz and qminers
 - [overview-public](https://github.com/radys-s/overview-public) · A local dashboard of where your computer time, AI tokens and money go, per project
 - [growthOS](https://github.com/radys-s/growthOS) · Ranks competitions, internships and projects by how much they move my profile toward a goal.
 - [cassini-hackathon](https://github.com/radys-s/cassini-hackathon) · Second Look: which ship left the oil slick? Ranks ships near Sentinel-1 slick detections with AIS, drift and a chance check. CASSINI Hackathon Prague 2026.
 - [posta](https://github.com/radys-s/posta) · Gmail dressed as a desktop mail app in your Omarchy theme. A small Chrome extension.
-- [refrakt](https://github.com/radys-s/refrakt) · Chat app that routes each prompt across free LLM APIs using your own keys. FastAPI + React.
 <!-- activity:end -->
 
 ### what I use
