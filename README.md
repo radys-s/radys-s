@@ -1,7 +1,7 @@
 <img src="assets/hero.svg" width="100%" alt="Tomáš Řádek — student from Czechia">
 
 <!-- commits:start -->
-### [735 public commits](https://github.com/search?q=author%3Aradys-s+is%3Apublic&type=commits)
+### [756 public commits](https://github.com/search?q=author%3Aradys-s+is%3Apublic&type=commits)
 <!-- commits:end -->
 
 Hi, I'm Tomáš. I'm in high school in Czechia, and most of what's on this account started as
@@ -44,11 +44,11 @@ model routing to T3 Code.
 
 ### recently worked on
 
-- [AlgoTrade](https://github.com/radys-s/AlgoTrade) · competition in prague hosted by matfyz and qminers
-- [overview-public](https://github.com/radys-s/overview-public) · A local dashboard of where your computer time, AI tokens and money go, per project
-- [growthOS](https://github.com/radys-s/growthOS) · Ranks competitions, internships and projects by how much they move my profile toward a goal.
-- [cassini-hackathon](https://github.com/radys-s/cassini-hackathon) · Second Look: which ship left the oil slick? Ranks ships near Sentinel-1 slick detections with AIS, drift and a chance check. CASSINI Hackathon Prague 2026.
-- [posta](https://github.com/radys-s/posta) · Gmail dressed as a desktop mail app in your Omarchy theme. A small Chrome extension.
+- [impostor](https://github.com/radys-s/impostor) · Impostor - free Czech party game (Flutter, iPhone sideload)
+- [aibridge-studio](https://github.com/radys-s/aibridge-studio) · Plan with Claude Code or Codex, implement with a cheap model, verify and review the diff.
+- [aibridge](https://github.com/radys-s/aibridge) · Local memory and context layer for AI coding agents. Retrieves only what the task needs.
+- [siren](https://github.com/radys-s/siren) · A benchmark that lures coding agents into unsafe actions and measures whether a sandbox resists. Deterministic scoring, prompt-injection tasks, sandbox replay.
+- [skill-router](https://github.com/radys-s/skill-router) · Local prompt routing for Agent Skills in Claude Code and Codex. Testable rules, description matching and a Python CLI.
 <!-- activity:end -->
 
 ### what I use
