@@ -44,8 +44,8 @@ model routing to T3 Code.
 
 ### recently worked on
 
-- [impostor](https://github.com/radys-s/impostor) · Impostor - free Czech party game (Flutter, iPhone sideload)
 - [aibridge-studio](https://github.com/radys-s/aibridge-studio) · Plan with Claude Code or Codex, implement with a cheap model, verify and review the diff.
+- [impostor](https://github.com/radys-s/impostor) · Impostor - free Czech party game (Flutter, iPhone sideload)
 - [aibridge](https://github.com/radys-s/aibridge) · Local memory and context layer for AI coding agents. Retrieves only what the task needs.
 - [siren](https://github.com/radys-s/siren) · A benchmark that lures coding agents into unsafe actions and measures whether a sandbox resists. Deterministic scoring, prompt-injection tasks, sandbox replay.
 - [skill-router](https://github.com/radys-s/skill-router) · Local prompt routing for Agent Skills in Claude Code and Codex. Testable rules, description matching and a Python CLI.
