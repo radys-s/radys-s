@@ -1,7 +1,7 @@
 <img src="assets/hero.svg" width="100%" alt="Tomáš Řádek — student from Czechia">
 
 <!-- commits:start -->
-### [771 public commits](https://github.com/search?q=author%3Aradys-s+is%3Apublic&type=commits)
+### [776 public commits](https://github.com/search?q=author%3Aradys-s+is%3Apublic&type=commits)
 <!-- commits:end -->
 
 Hi, I'm Tomáš. I'm in high school in Czechia, and most of what's on this account started as
@@ -44,11 +44,11 @@ model routing to T3 Code.
 
 ### recently worked on
 
-- [impostor](https://github.com/radys-s/impostor) · Impostor - free Czech party game (Flutter, iPhone sideload)
 - [refrakt](https://github.com/radys-s/refrakt) · Chat app that routes each prompt across free LLM APIs using your own keys. FastAPI + React.
+- [cassini-hackathon](https://github.com/radys-s/cassini-hackathon) · Second Look: which ship left the oil slick? Ranks ships near Sentinel-1 slick detections with AIS, drift and a chance check. CASSINI Hackathon Prague 2026.
+- [impostor](https://github.com/radys-s/impostor) · Impostor - free Czech party game (Flutter, iPhone sideload)
 - [aibridge-studio](https://github.com/radys-s/aibridge-studio) · Plan with Claude Code or Codex, implement with a cheap model, verify and review the diff.
 - [siren](https://github.com/radys-s/siren) · A benchmark that lures coding agents into unsafe actions and measures whether a sandbox resists. Deterministic scoring, prompt-injection tasks, sandbox replay.
-- [cassini-hackathon](https://github.com/radys-s/cassini-hackathon) · Second Look: which ship left the oil slick? Ranks ships near Sentinel-1 slick detections with AIS, drift and a chance check. CASSINI Hackathon Prague 2026.
 <!-- activity:end -->
 
 ### what I use
