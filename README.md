@@ -55,7 +55,7 @@ tokens go, [iron-dust](https://github.com/radys-s/iron-dust) is a turn-based str
 
 ### recently worked on
 
-- [radar](https://github.com/radys-s/radar) · Lokální přehled Wi-Fi sítě s odhadem místnosti nad TP-Link Archer BE550 v2
+- [radar](https://github.com/radys-s/radar) · Local Wi-Fi network overview with room estimates, on top of a TP-Link Archer BE550 v2
 - [growthOS](https://github.com/radys-s/growthOS) · Ranks competitions, internships and projects by how much they move my profile toward a goal.
 - [aibridge](https://github.com/radys-s/aibridge) · Local memory and context layer for AI coding agents. Retrieves only what the task needs.
 - [skill-router](https://github.com/radys-s/skill-router) · Local prompt routing for Agent Skills in Claude Code and Codex. Testable rules, description matching and a Python CLI.
