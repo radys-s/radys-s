@@ -67,11 +67,13 @@ def main() -> None:
             f"{tag} · {published[:10]}"
         )
     lines += ["", "### recently worked on", ""]
-    for repo in repos[:5]:
+    text = README.read_text(encoding="utf-8")
+    # A repo with a project card is already introduced above the list.
+    carded = {name.lower() for name in re.findall(rf'href="https://github.com/{USER}/([^"]+)"><img', text)}
+    for repo in [r for r in repos if r["name"].lower() not in carded][:5]:
         description = f" · {repo['description']}" if repo["description"] else ""
         lines.append(f"- [{repo['name']}]({repo['html_url']}){description}")
 
-    text = README.read_text(encoding="utf-8")
     new = replace_block(text, "activity", "\n".join(lines))
     README.write_text(refresh_commit_count(new), encoding="utf-8")
 
