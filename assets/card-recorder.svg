@@ -2,7 +2,7 @@
 <style>.d{animation:g 2.4s ease-in-out infinite}@keyframes g{50%{opacity:.35}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
 <rect x="1" y="1" width="598" height="238" rx="14" fill="#050806" stroke="#14321d" stroke-width="2"/>
 <rect x="1" y="30" width="4" height="54" rx="2" fill="#39d353"/>
-<text x="34" y="48" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Consolas,Menlo,monospace" font-size="13" fill="#3d6148">Dart · Flutter</text>
+<text x="34" y="48" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Consolas,Menlo,monospace" font-size="13" fill="#6f9a7c">Dart · Flutter</text>
 <rect x="484.4" y="30" width="81.6" height="26" rx="13" fill="#0b1f12" stroke="#1d4a2a"/>
 <circle class="d" cx="498.4" cy="43" r="4" fill="#39d353"/>
 <text x="508.4" y="48" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Consolas,Menlo,monospace" font-size="13" fill="#b6f0c4">active</text>

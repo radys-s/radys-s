@@ -1,7 +1,10 @@
-<img src="assets/hero.svg" width="100%" alt="Tomáš Řádek — student from Czechia">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/hero-phone.svg">
+  <img src="assets/hero.svg" width="100%" alt="Tomáš Řádek, student from Czechia">
+</picture>
 
 <!-- commits:start -->
-### [777 public commits](https://github.com/search?q=author%3Aradys-s+is%3Apublic&type=commits)
+### [778 public commits](https://github.com/search?q=author%3Aradys-s+is%3Apublic&type=commits)
 <!-- commits:end -->
 
 Hi, I'm Tomáš. I'm in high school in Czechia, and most of what's on this account started as
@@ -18,20 +21,28 @@ coding agents plan, hand off and check each other's work.
 
 ### things I'm building
 
-<a href="https://github.com/radys-s/recorder"><img src="assets/card-recorder.svg" width="49%" alt="recorder"></a>
-<a href="https://github.com/radys-s/gymzapisnik"><img src="assets/card-gymzapisnik.svg" width="49%" alt="gymzapisnik"></a>
-<a href="https://github.com/radys-s/refrakt"><img src="assets/card-refrakt.svg" width="49%" alt="refrakt"></a>
-<a href="https://github.com/radys-s/aibridge-studio"><img src="assets/card-aibridge-studio.svg" width="49%" alt="aibridge-studio"></a>
-<a href="https://github.com/radys-s/iron-dust"><img src="assets/card-iron-dust.svg" width="49%" alt="iron-dust"></a>
-<a href="https://github.com/radys-s/opsys"><img src="assets/card-opsys.svg" width="49%" alt="opsys"></a>
-<a href="https://github.com/radys-s/AlgoTrade"><img src="assets/card-algotrade.svg" width="49%" alt="AlgoTrade"></a>
-<a href="https://github.com/radys-s/impostor"><img src="assets/card-impostor.svg" width="49%" alt="impostor"></a>
+<a href="https://github.com/radys-s/cassini-hackathon"><img src="assets/card-second-look.svg" width="400" alt="Second Look: which ship left the oil slick?"></a>
+<a href="https://github.com/radys-s/siren"><img src="assets/card-siren.svg" width="400" alt="Siren: a safety benchmark for coding agents"></a>
+<a href="https://github.com/radys-s/recorder"><img src="assets/card-recorder.svg" width="400" alt="recorder: lessons into notes and quizzes"></a>
+<a href="https://github.com/radys-s/refrakt"><img src="assets/card-refrakt.svg" width="400" alt="refrakt: chat across free LLM APIs"></a>
+<a href="https://github.com/radys-s/aibridge-studio"><img src="assets/card-aibridge-studio.svg" width="400" alt="aibridge-studio: plan, build and review with several models"></a>
+<a href="https://github.com/radys-s/gymzapisnik-beta"><img src="assets/card-gymzapisnik.svg" width="400" alt="gymzapisnik: a fast gym log"></a>
+<a href="https://github.com/radys-s/AlgoTrade"><img src="assets/card-algotrade.svg" width="400" alt="AlgoTrade: trading strategy from a 24-hour hackathon"></a>
+<a href="https://github.com/radys-s/impostor"><img src="assets/card-impostor.svg" width="400" alt="impostor: a Czech party game"></a>
 
-Smaller ones: [growthOS](https://github.com/radys-s/growthOS) ranks competitions and internships
-by how much they'd actually help, [aibridge](https://github.com/radys-s/aibridge) is a memory layer
-for coding agents, [athlete-os](https://github.com/radys-s/athlete-os) is the gym tracker that
-gymzapisnik grew out of, and my [t3code fork](https://github.com/radys-s/t3code) adds automatic
-model routing to T3 Code.
+Second Look has a [live demo](https://radys-s.github.io/cassini-hackathon/app/atlas.html).
+
+Smaller ones: [skill-router](https://github.com/radys-s/skill-router) picks the right skill for a
+coding agent's prompt, [posta](https://github.com/radys-s/posta) dresses Gmail as a desktop mail
+app, [overview](https://github.com/radys-s/overview-public) shows where my computer time and AI
+tokens go, [iron-dust](https://github.com/radys-s/iron-dust) is a turn-based strategy in Godot,
+[opsys](https://github.com/radys-s/opsys) switches Windows between work modes, and my
+[t3code fork](https://github.com/radys-s/t3code) adds automatic model routing to T3 Code.
+
+### in other people's projects
+
+- [zizmor](https://github.com/zizmorcore/zizmor/pull/2664), a security linter for GitHub Actions:
+  it now flags `benc-uk/workflow-dispatch`, because the GitHub CLI already does that job.
 
 <!-- activity:start -->
 ### latest releases
@@ -44,21 +55,19 @@ model routing to T3 Code.
 
 ### recently worked on
 
+- [radar](https://github.com/radys-s/radar) · Lokální přehled Wi-Fi sítě s odhadem místnosti nad TP-Link Archer BE550 v2
 - [growthOS](https://github.com/radys-s/growthOS) · Ranks competitions, internships and projects by how much they move my profile toward a goal.
-- [refrakt](https://github.com/radys-s/refrakt) · Chat app that routes each prompt across free LLM APIs using your own keys. FastAPI + React.
-- [cassini-hackathon](https://github.com/radys-s/cassini-hackathon) · Second Look: which ship left the oil slick? Ranks ships near Sentinel-1 slick detections with AIS, drift and a chance check. CASSINI Hackathon Prague 2026.
-- [impostor](https://github.com/radys-s/impostor) · Impostor - free Czech party game (Flutter, iPhone sideload)
-- [aibridge-studio](https://github.com/radys-s/aibridge-studio) · Plan with Claude Code or Codex, implement with a cheap model, verify and review the diff.
+- [aibridge](https://github.com/radys-s/aibridge) · Local memory and context layer for AI coding agents. Retrieves only what the task needs.
+- [skill-router](https://github.com/radys-s/skill-router) · Local prompt routing for Agent Skills in Claude Code and Codex. Testable rules, description matching and a Python CLI.
+- [opsys](https://github.com/radys-s/opsys) · Work-mode switcher for Windows 11: restores project context, suggests what to close. Tauri.
 <!-- activity:end -->
 
 ### what I use
 
-```
-daily      Python, Dart/Flutter, TypeScript, React, FastAPI, SQLite / Postgres
-sometimes  Rust (Tauri), Godot, Next.js, Supabase
-ml         classical ML and deep learning, mostly from olympiad work
-around it  Claude Code, Codex, git, a lot of Obsidian notes
-```
+- **daily:** Python, Dart/Flutter, TypeScript, React, FastAPI, SQLite / Postgres
+- **sometimes:** Rust (Tauri), Godot, Next.js, Supabase
+- **ml:** classical ML and deep learning, mostly from olympiad work
+- **around it:** Claude Code, Codex, git, a lot of Obsidian notes
 
 <img src="assets/divider.svg" width="100%" alt="">
 
