@@ -4,7 +4,7 @@
 </picture>
 
 <!-- commits:start -->
-### [804 public commits](https://github.com/search?q=author%3Aradys-s+is%3Apublic&type=commits)
+### [805 public commits](https://github.com/search?q=author%3Aradys-s+is%3Apublic&type=commits)
 <!-- commits:end -->
 
 Hi, I'm Tomáš. I'm in high school in Czechia, and most of what's on this account started as
@@ -55,10 +55,10 @@ tokens go, [iron-dust](https://github.com/radys-s/iron-dust) is a turn-based str
 
 ### recently worked on
 
+- [growthOS](https://github.com/radys-s/growthOS) · Ranks competitions, internships and projects by how much they move my profile toward a goal.
 - [skill-router](https://github.com/radys-s/skill-router) · Local prompt routing for Agent Skills in Claude Code and Codex. Testable rules, description matching and a Python CLI.
 - [opsys](https://github.com/radys-s/opsys) · Work-mode switcher for Windows 11: restores project context, suggests what to close. Tauri.
 - [radar](https://github.com/radys-s/radar) · Local Wi-Fi network overview with room estimates, on top of a TP-Link Archer BE550 v2
-- [growthOS](https://github.com/radys-s/growthOS) · Ranks competitions, internships and projects by how much they move my profile toward a goal.
 - [aibridge](https://github.com/radys-s/aibridge) · Local memory and context layer for AI coding agents. Retrieves only what the task needs.
 <!-- activity:end -->
 
